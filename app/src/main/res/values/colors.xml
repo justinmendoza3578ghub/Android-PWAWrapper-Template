@@ -1,9 +1,108 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="colorPrimary">#002E6E</color>
-    <color name="colorPrimaryDark">#001555</color>
-    <color name="colorPrimaryLight">#1A4888</color>
-    <color name="colorAccent">#FFFFFF</color>
+
+    <color name="colorPrimaryLight">@color/material_ref_palette_indigo100</color>
+    <color name="colorPrimary">@color/material_ref_palette_indigo500</color>
+    <color name="colorPrimaryDark">@color/material_ref_palette_indigo900</color>
+    <color name="colorPrimaryAccent">@color/material_ref_palette_indigo200</color>
+    <color name="colorPrimaryText">@color/white</color>
+
+    <color name="colorSecondaryLight">@color/material_ref_palette_yellow100</color>
+    <color name="colorSecondary">@color/material_ref_palette_yellow500</color>
+    <color name="colorSecondaryDark">@color/material_ref_palette_yellow900</color>
+    <color name="colorSecondaryAccent">@color/material_ref_palette_yellow200</color>
+    <color name="colorSecondaryText">@color/black</color>
+
+    <color name="colorErrorLight">@color/material_ref_palette_red100</color>
+    <color name="colorError">@color/material_ref_palette_red500</color>
+    <color name="colorErrorDark">@color/material_ref_palette_red900</color>
+    <color name="colorErrorAccent">@color/material_ref_palette_red200</color>
+    <color name="colorErrorText">@color/white</color>
+
+    <color name="colorNeutralLight">@color/material_ref_palette_neutral100</color>
+    <color name="colorNeutral">@color/material_ref_palette_neutral500</color>
+    <color name="colorNeutralDark">@color/material_ref_palette_neutral900</color>
+
+    <color name="colorProgressBar">@color/material_ref_palette_green500</color>
+
+    <!-- Material2 Color Palettes -->
+    <color name="material_ref_palette_red100">#FFCDD2</color>
+    <color name="material_ref_palette_red200">#EF9A9A</color>
+    <color name="material_ref_palette_red500">#F44336</color>
+    <color name="material_ref_palette_red800">#C62828</color>
+    <color name="material_ref_palette_red900">#B71C1C</color>
+
+    <color name="material_ref_palette_pink100">#F8BBD0</color>
+    <color name="material_ref_palette_pink200">#F48FB1</color>
+    <color name="material_ref_palette_pink500">#E91E63</color>
+    <color name="material_ref_palette_pink800">#AD1457</color>
+    <color name="material_ref_palette_pink900">#880E4F</color>
+
+    <color name="material_ref_palette_purple100"> #E1BEE7 </color>
+    <color name="material_ref_palette_purple200"> #CE93D8 </color>
+    <color name="material_ref_palette_purple500"> #9C27B0 </color>
+    <color name="material_ref_palette_purple800"> #6A1B9A </color>
+    <color name="material_ref_palette_purple900"> #4A148C </color>
+
+    <color name="material_ref_palette_indigo100"> #C5CAE9 </color>
+    <color name="material_ref_palette_indigo200"> #9FA8DA </color>
+    <color name="material_ref_palette_indigo500"> #3F51B5 </color>
+    <color name="material_ref_palette_indigo800"> #283593 </color>
+    <color name="material_ref_palette_indigo900"> #1A237E </color>
+
+    <color name="material_ref_palette_blue100"> #BBDEFB </color>
+    <color name="material_ref_palette_blue200"> #90CAF9 </color>
+    <color name="material_ref_palette_blue500"> #2196F3 </color>
+    <color name="material_ref_palette_blue800"> #1565C0 </color>
+    <color name="material_ref_palette_blue900"> #0D47A1 </color>
+
+    <color name="material_ref_palette_teal100"> #B2DFDB </color>
+    <color name="material_ref_palette_teal200"> #80CBC4 </color>
+    <color name="material_ref_palette_teal500"> #009688 </color>
+    <color name="material_ref_palette_teal800"> #00695C </color>
+    <color name="material_ref_palette_teal900"> #004D40 </color>
+
+    <color name="material_ref_palette_green100"> #C8E6C9 </color>
+    <color name="material_ref_palette_green200"> #A5D6A7 </color>
+    <color name="material_ref_palette_green500"> #4CAF50 </color>
+    <color name="material_ref_palette_green800"> #2E7D32 </color>
+    <color name="material_ref_palette_green900"> #1B5E20 </color>
+
+    <color name="material_ref_palette_yellow100"> #FFF9C4 </color>
+    <color name="material_ref_palette_yellow200"> #FFF59D </color>
+    <color name="material_ref_palette_yellow500"> #FFEB3B </color>
+    <color name="material_ref_palette_yellow800"> #FBC02D </color>
+    <color name="material_ref_palette_yellow900"> #F57F17 </color>
+
+    <color name="material_ref_palette_orange100"> #FFE0B2 </color>
+    <color name="material_ref_palette_orange200"> #FFCC80 </color>
+    <color name="material_ref_palette_orange500"> #FF9800 </color>
+    <color name="material_ref_palette_orange800"> #EF6C00 </color>
+    <color name="material_ref_palette_orange900"> #E65100 </color>
+
+    <color name="material_ref_palette_deep_orange100"> #FFCCBC </color>
+    <color name="material_ref_palette_deep_orange200"> #FFAB91 </color>
+    <color name="material_ref_palette_deep_orange500"> #FF5722 </color>
+    <color name="material_ref_palette_deep_orange800"> #D84315 </color>
+    <color name="material_ref_palette_deep_orange900"> #BF360C </color>
+
+    <color name="material_ref_palette_gray100"> #F5F5F5 </color>
+    <color name="material_ref_palette_gray200"> #EEEEEE </color>
+    <color name="material_ref_palette_gray500"> #9E9E9E </color>
+    <color name="material_ref_palette_gray800"> #424242 </color>
+    <color name="material_ref_palette_gray900"> #212121 </color>
+
+    <color name="material_ref_palette_neutral100"> #FFFFFF </color>
+    <color name="material_ref_palette_neutral200"> #FAFAFA </color>
+    <color name="material_ref_palette_neutral500"> #9E9E9E </color>
+    <color name="material_ref_palette_neutral800"> #121212 </color>
+    <color name="material_ref_palette_neutral900"> #000000 </color>
+
+    <color name="material_ref_palette_transparent_black"> #00000000 </color>
+    <color name="material_ref_palette_transparent_white"> #FFFFFF00 </color>
+
     <color name="white">#FFFFFF</color>
-    <color name="green">#4caf50</color>
+    <color name="black">#000000</color>
+
+    
 </resources>
