@@ -1,4 +1,4 @@
-package at.cosmosinsurance.online.ui;
+package com.pwawrapper.template.ui;
 
 import android.app.Activity;
 import android.app.ActivityManager;
@@ -14,8 +14,8 @@ import android.webkit.WebView;
 import android.widget.LinearLayout;
 import android.widget.ProgressBar;
 
-import at.cosmosinsurance.online.Constants;
-import at.cosmosinsurance.online.R;
+import com.pwawrapper.template.Config;
+import com.pwawrapper.template.R;
 
 public class UIManager {
     // Instance variables
@@ -28,16 +28,16 @@ public class UIManager {
 
     public UIManager(Activity activity) {
         this.activity = activity;
-        this.progressBar = (ProgressBar) activity.findViewById(R.id.progressBarBottom);
-        this.progressSpinner = (ProgressBar) activity.findViewById(R.id.progressSpinner);
-        this.offlineContainer = (LinearLayout) activity.findViewById(R.id.offlineContainer);
-        this.webView = (WebView) activity.findViewById(R.id.webView);
+        this.progressBar = activity.findViewById(R.id.progressBar);
+        this.progressSpinner = activity.findViewById(R.id.progressSpinner);
+        this.offlineContainer = activity.findViewById(R.id.offlineContainer);
+        this.webView = activity.findViewById(R.id.webView);
 
         // set click listener for offline-screen
         offlineContainer.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                webView.loadUrl(Constants.getWebAppUrl());
+                webView.loadUrl(Config.getWebAppUrl());
                 setOffline(false);
             }
         });
@@ -46,21 +46,15 @@ public class UIManager {
     // Set Loading Progress for ProgressBar
     public void setLoadingProgress(int progress) {
         // set progress in UI
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
-            progressBar.setProgress(progress, true);
-        } else {
-            progressBar.setProgress(progress);
-        }
-
+        progressBar.setProgress(progress, true);
         // hide ProgressBar if not applicable
         if (progress >= 0 && progress < 100) {
             progressBar.setVisibility(View.VISIBLE);
         } else {
             progressBar.setVisibility(View.INVISIBLE);
         }
-
         // get app screen back if loading is almost complete
-        if (progress >= Constants.PROGRESS_THRESHOLD && !pageLoaded) {
+        if (progress >= Config.PROGRESS_THRESHOLD && !pageLoaded) {
             setLoading(false);
         }
     }
@@ -92,21 +86,9 @@ public class UIManager {
 
     // set icon in recent activity view to a white one to be visible in the app bar
     public void changeRecentAppsIcon() {
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP) {
-            Bitmap iconWhite = BitmapFactory.decodeResource(activity.getResources(), R.drawable.ic_appbar);
-
-            TypedValue typedValue = new TypedValue();
-            Resources.Theme theme = activity.getTheme();
-            theme.resolveAttribute(R.color.colorPrimary, typedValue, true);
-            int color = typedValue.data;
-
-            ActivityManager.TaskDescription description = new ActivityManager.TaskDescription(
-                    activity.getResources().getString(R.string.app_name),
-                    iconWhite,
-                    color
-            );
-            activity.setTaskDescription(description);
-            iconWhite.recycle();
-        }
-    }
+        // Update recent apps appearance
+        Bitmap bitmap = BitmapFactory.decodeResource(activity.getResources(), R.mipmap.ic_launcher);
+        ActivityManager.TaskDescription taskDesc = new ActivityManager.TaskDescription(activity.getString(R.string.app_name), bitmap, activity.getColor(R.color.colorPrimary));
+        activity.setTaskDescription(taskDesc);
+    }        
 }
