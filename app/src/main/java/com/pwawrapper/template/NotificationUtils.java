@@ -1,4 +1,4 @@
-package at.cosmosinsurance.online;
+package com.pwawrapper.template;
 
 import android.app.Notification;
 import android.app.NotificationChannel;
@@ -13,8 +13,8 @@ import androidx.core.app.NotificationManagerCompat;
 public class NotificationUtils extends ContextWrapper {
 
     private NotificationManagerCompat mManager;
-    public static final String PRIVATE_CHANNEL_ID = "at.cosmosinsurance.online.private";
-    public static final String PUBLIC_CHANNEL_ID = "at.cosmosinsurance.online.public";
+    public static final String PRIVATE_CHANNEL_ID = "com.pwawrapper.template.private";
+    public static final String PUBLIC_CHANNEL_ID = "com.pwawrapper.template.public";
     public static final String PRIVATE_CHANNEL_NAME = "PRIVATE CHANNEL";
     public static final String PUBLIC_CHANNEL_NAME = "PUBLIC CHANNEL";
 
