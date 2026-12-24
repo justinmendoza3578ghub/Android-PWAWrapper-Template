@@ -1,20 +1,24 @@
-package at.cosmosinsurance.online;
+package com.pwawrapper.template;
 
-public class Constants {
-    public Constants(){}
+public class Config {
+    public Config(){}
     // Root page
     public static String getWebAppUrl() {
-        return BuildConfig.DEBUG ? "https://test.cosmosins.com/" : "https://cosmosinsurance.cy/";
+        return "https://www.sacrt.com";
     }
 
     public static String getWebAppHost() {
-        return BuildConfig.DEBUG ? "test.cosmosins.com" : "cosmosinsurance.cy";
+        return "www.sacrt.com";
+    }
+
+	public static String getWebAppDomain() {
+        return "sacrt.com";
     }
 
 	// User Agent tweaks
     public static boolean POSTFIX_USER_AGENT = true; // set to true to append USER_AGENT_POSTFIX to user agent
     public static boolean OVERRIDE_USER_AGENT = false; // set to true to use USER_AGENT instead of default one
-    public static String USER_AGENT_POSTFIX = "CosmosOnlineApp"; // useful for identifying traffic, e.g. in Google Analytics
+    public static String USER_AGENT_POSTFIX = "PWAWrapper Template"; // useful for identifying traffic, e.g. in Google Analytics
     public static String USER_AGENT = "Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/59.0.3071.115 Mobile Safari/537.36";
 	
 	// Constants
