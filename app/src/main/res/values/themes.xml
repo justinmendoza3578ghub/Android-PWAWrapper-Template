@@ -1,0 +1,39 @@
+<resources>
+    <!-- Base application theme. -->
+    <style name="Theme.AppTheme" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- Brand Colors -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorOnPrimary">@color/colorPrimaryText</item>
+        <item name="colorPrimaryContainer">@color/colorPrimaryLight</item>
+        <item name="colorOnPrimaryContainer">@color/colorPrimaryDark</item>
+
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorOnSecondary">@color/colorSecondaryText</item>
+        <item name="colorSecondaryContainer">@color/colorSecondaryLight</item>
+        <item name="colorOnSecondaryContainer">@color/colorSecondaryDark</item>
+
+        <item name="colorError">@color/colorError</item>
+        <item name="colorOnError">@color/colorErrorText</item>
+        <item name="colorErrorContainer">@color/colorErrorLight</item>
+        <item name="colorOnErrorContainer">@color/colorErrorDark</item>
+
+       <item name="android:colorBackground">@color/colorNeutralLight </item>
+       <item name="colorOnBackground">@color/colorNeutralDark </item>
+
+       <item name="colorSurface">@color/colorNeutralLight</item>
+       <item name="colorOnSurface">@color/colorNeutralDark</item>
+    
+
+        <!-- Make status bar transparent for edge-to-edge -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+
+        <!-- Set status bar icon color. true = dark icons (for light background) -->
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+
+
+
+</resources>
