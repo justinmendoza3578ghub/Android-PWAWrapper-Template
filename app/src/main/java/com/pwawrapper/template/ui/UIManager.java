@@ -87,7 +87,7 @@ public class UIManager {
     // set icon in recent activity view to a white one to be visible in the app bar
     public void changeRecentAppsIcon() {
         // Update recent apps appearance
-        Bitmap bitmap = BitmapFactory.decodeResource(activity.getResources(), R.mipmap.ic_launcher);
+        Bitmap bitmap = BitmapFactory.decodeResource(activity.getResources(), R.drawable.ic_appbar);
         ActivityManager.TaskDescription taskDesc = new ActivityManager.TaskDescription(activity.getString(R.string.app_name), bitmap, activity.getColor(R.color.colorPrimary));
         activity.setTaskDescription(taskDesc);
     }        
