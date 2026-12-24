@@ -1,0 +1,33 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.AppTheme" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your dark theme here. -->
+        <!-- Brand Colors -->
+        <item name="colorPrimary">@color/colorPrimaryAccent</item>
+        <item name="colorOnPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryContainer">@color/colorPrimaryDark</item>
+        <item name="colorOnPrimaryContainer">@color/colorPrimaryLight</item>
+
+        <item name="colorSecondary">@color/colorSecondaryAccent</item>
+        <item name="colorOnSecondary">@color/colorSecondary</item>
+        <item name="colorSecondaryContainer">@color/colorSecondaryDark</item>
+        <item name="colorOnSecondaryContainer">@color/colorSecondaryLight</item>
+
+        <item name="colorError">@color/colorErrorAccent</item>
+        <item name="colorOnError">@color/colorError</item>
+        <item name="colorErrorContainer">@color/colorErrorDark</item>
+        <item name="colorOnErrorContainer">@color/colorErrorLight</item>
+
+       <item name="android:colorBackground">@color/colorNeutral</item>
+       <item name="colorOnBackground">@color/colorNeutralLight</item>
+
+       <item name="colorSurface">@color/colorNeutral</item>
+       <item name="colorOnSurface">@color/colorNeutralLight</item>
+
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <!-- In dark mode, status bar icons should be light -->
+        <item name="android:windowLightStatusBar">false</item>
+        <!-- Use the primary dark color for the status bar for a seamless look -->
+        <item name="android:statusBarColor">@color/colorPrimaryDark</item>
+    </style>
+</resources>
